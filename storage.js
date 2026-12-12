@@ -1,0 +1,1 @@
+const defaults={A:0,B:0,games:0,total:0,sound:true,vibration:false,mode:'A'};export function load(){try{return {...defaults,...JSON.parse(localStorage.getItem('catch-love-v1')||'{}')}}catch{return {...defaults}}}export function save(data){try{localStorage.setItem('catch-love-v1',JSON.stringify(data))}catch{}}
